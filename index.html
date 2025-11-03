@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Final bootstrap</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="all">
+      <nav class="navbar navbar-expand-sm bg-success p-2">
+        <a class="navbar-brand" href="#">Hajj & Umrah</a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#x"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <ul id="x" class="navbar-nav collapse navbar-collapse">
+          <li class="nav-item"><a class="nav-link active" href="">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="">Blog</a></li>
+
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle bg-warning btnD"
+              data-bs-toggle="dropdown"
+              href="#"
+              role="button"
+              aria-expanded="false"
+              >✈️Our Travel Packages</a
+            >
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item" href="#scrollspyHeading3">Hajj Programs</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#scrollspyHeading4">Umrah Programs</a>
+              </li>
+              <li><hr class="dropdown-divider" /></li>
+              <li>
+                <a class="dropdown-item" href="#scrollspyHeading5">Our Services</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true"> Contact Us</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input
+            class="form-control me-2"
+            type="search"
+            placeholder="Search"
+            aria-label="Search"
+          />
+          <button class="btn btn-outline-warning me-2" type="submit">
+            Search
+          </button>
+          <button onclick="openLogin()" class="btn btn-outline-warning">
+            Login
+          </button>
+          <div id="loginModal" class="login-modal">
+            <div class="login-content">
+              <span
+                >Login<button onclick="closeLogin()" class="close-btn">
+                  &times;
+                </button></span
+              >
+
+              <hr />
+              <p>Email address</p>
+              <input type="email" class="form-control mb-2" />
+              <span class="ham">we will never share anything.</span>
+              <br />
+              <p>Password</p>
+              <input type="password" class="form-control mb-2" />
+
+              <div class="form-check form-switch">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  role="switch"
+                  id="switchCheckDefault"
+                />
+                <label class="form-check-label" for="switchCheckDefault"
+                  >Remember me</label
+                >
+              </div>
+
+              <div class="d-flex justify-content-between mt-3">
+                <button class="btn btn-success">Login</button>
+                <button onclick="closeLogin()" class="btn btn-secondary">
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        </form>
+      </nav>
+
+      <div id="c1" class="carousel slide">
+        <div class="carousel-inner">
+          <div
+            class="carousel-item active img-fluid position-relative"
+            style="height: 680px"
+          >
+            <img
+              src="imges/2.jpg"
+              class="d-block w-100 h-100"
+              style="object-fit: cover"
+            />
+          </div>
+          <div class="carousel-item" style="height: 680px">
+            <img
+              src="imges/4.jpg"
+              class="d-block w-100 h-100"
+              style="object-fit: cover"
+            />
+          </div>
+          <div class="carousel-item" style="height: 680px">
+            <img
+              src="imges/33.jpg"
+              class="d-block w-100 h-100"
+              style="object-fit: cover"
+            />
+          </div>
+          <div class="carousel-item" style="height: 680px">
+            <img
+              src="imges/10.jpg"
+              class="d-block w-100 h-100"
+              style="object-fit: cover"
+            />
+          </div>
+          <div class="carousel-item" style="height: 680px">
+            <img
+              src="imges/11.jpg"
+              class="d-block w-100 h-100"
+              style="object-fit: cover"
+            />
+          </div>
+
+          <div class="position-fixed icon-sidebar z-3">
+            <a href="#"><i class="fab fa-facebook-square"></i></a>
+            <a href="#"><i class="fab fa-whatsapp-square"></i></a>
+            <a href="#"><i class="fab fa-twitter-square"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram-square"></i></a>
+          </div>
+
+          <div class="position-absolute text">
+            <h1 class="t">Maka</h1>
+            <p class="pp">we will go to Maka soon</p>
+            <button class="btn btn-warning">Visit Us</button>
+          </div>
+          
+        </div>
+
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#c1"
+            data-bs-slide-to="0"
+            class="active"
+            aria-label="slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#c1"
+            data-bs-slide-to="1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#c1"
+            data-bs-slide-to="2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#c1"
+            data-bs-slide-to="3"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#c1"
+            data-bs-slide-to="4"
+          ></button>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#c1"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#c1"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <div class="d2 col">
+        <h2>🕋 WELCOME</h2>
+        <p>Are you planning to perform Hajj or Umrah?
+           We offer the ultimate pilgrimage experience, covering Makkah, Madinah, and beyond. 
+          <br>Whether you’re looking for a short spiritual visit or a full 10-day journey of faith,
+           we take care of every detail —from flights and hotels to guided.</p>
+        <button class="btn btn-warning">Learn More</button>
+      </div>
+      <hr />
+      <div class="d3">
+        <p>🌍 Popular Pilgrimage Packages</p>
+      </div>
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+            >
+              Umrah Packages
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              <strong>Experience the serenity of Umrah with our tailored packages:
+                      • Weekend Umrah: Perfect for a short spiritual escape
+                      • All packages include visa assistance, hotel booking, and guided rituals
+              </strong>• Custom Umrah: Choose your dates, hotels, and services
+              <code>• Ramadan Umrah: Witness the blessings of the holy month in Makkah</code> 24/7 support available throughout your journey
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo"
+            >
+              Hajj Programs
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              <strong>Join our trusted Hajj programs designed for every pilgrim:</strong>• Includes flights, meals, religious seminars, and on-ground assistance • Economy Hajj: Affordable, well-organized, and spiritually fulfilling
+              <code>• Group Hajj: Ideal for families and communities traveling together</code>🕋 Limited slots available – early booking recommended
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+              aria-expanded="false"
+              aria-controls="collapseThree"
+            >
+               Additional Services
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              <strong>We go beyond just booking – here’s what else we offer:</strong>• Hotel reservations near the Holy Mosques • Multilingual religious guides and translators • Health and safety support during your trip • Mobile app to track your itinerary and prayer times <code>• Direct flight booking with flexible dates</code>🌐 Your comfort and peace of mind are our priority
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="card w-100 mb-3">
+        <div class="card-body">
+          <h5 class="card-title text-center">Are you ready for Umrah this season?</h5>
+
+          <p class="card-text">
+            
+            Let us guide you through a peaceful and well-organized journey to the Holy Mosques.
+          </p>
+          <button id="liveAlertBtn" class="btn btn-success">
+            Execute Action
+          </button>
+          <br /><br />
+          <div class="form-floating">
+            <textarea
+              class="form-control"
+              placeholder="Leave a comment here"
+              id="floatingTextarea2"
+              style="height: 100px"
+            ></textarea>
+            <label for="floatingTextarea2">Comments</label>
+          </div>
+        </div>
+      </div>
+      <hr />
+
+      <div class="card w-100 mb-3 z-1">
+        <div class="card-body">
+          <h5 class="card-title text-center"> Looking for a trusted Hajj package?</h5>
+
+          <p class="card-text z-1">
+            Choose from economy, premium, or group options — all designed for comfort and devotion.
+          </p>
+          <button id="liveAlertBtn" class="btn btn-success">
+             Execute Action
+          </button>
+          <br /><br />
+          <div class="form-floating z-1">
+            <textarea
+              class="form-control"
+              placeholder="Leave a comment here"
+              id="floatingTextarea2"
+              style="height: 100px"
+            ></textarea>
+            <label for="floatingTextarea2">Comments</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="card w-100 mb-3 z-1">
+        <div class="card-body">
+          <h5 class="card-title text-center">Need help planning your pilgrimage?</h5>
+
+          <p class="card-text z-1">
+            Our team is here 24/7 to assist with flights, hotels, and religious guidance.
+          </p>
+          <button id="liveAlertBtn" class="btn btn-success">
+             Execute Action]
+          </button>
+          <br /><br />
+          <div class="form-floating z-1">
+            <textarea
+              class="form-control"
+              placeholder="Leave a comment here"
+              id="floatingTextarea2"
+              style="height: 100px"
+            ></textarea>
+            <label for="floatingTextarea2">Comments</label>
+          </div>
+        </div>
+      </div>
+      <hr />
+      <!---------------------------------------------------------------------------------------->
+      <div class="photo-parent">
+        <div class="photo"></div>
+      </div>
+      <!--------------------------------------------------------------------------------------------->
+      <div class="main-title">
+        <h1 class="first-t">🕋 Our Exclusive Packages for a Blessed Pilgrimage</h1>
+      </div>
+
+      <div class="container">
+        <div class="card-parent">
+          <div class="base">
+            <div class="card first-c" style="width: 20rem">
+              <img src="imges/11.jpg" class="card-img-top imgtop" alt="..." />
+
+              <div class="card-body">
+                
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <h5 class="card-title">EconomyUmrah Packages</h5>
+                  <a href="#" class="btn btn-warning">BookNow</a>
+                </div>
+                
+                <p class="card-text">
+                  Special packages at affordable prices, 
+                  with comfortable accommodation and services🕋.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="base in-middle">
+            <div class="card first-c" style="width: 20rem">
+              <img src="imges/12.jpg" class="card-img-top imgtop" alt="..." />
+
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <h5 class="card-title">Premium Hajj Programs</h5>
+                  <a href="#" class="btn btn-warning">Details</a>
+                </div>
+                <p class="card-text">
+                  Comprehensive Hajj programs with high-quality services,
+                   including accommodation, transportation🕋.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="base">
+            <div class="card first-c" style="width: 20rem">
+              <img src="imges/13.jpg" class="card-img-top imgtop col-sm" alt="..." />
+
+              <div class="card-body col-sm">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <h5 class="card-title">Ramadan Umrah</h5>
+                  <a href="#" class="btn btn-warning">Register Now</a>
+                </div>
+                <p class="card-text col-sm">
+                  Experience unforgettable spiritual moments in 
+                  the holy month of Ramadan with special Umrah programs🕋.
+
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!----------------------------------------------------------------->
+      <div class="container">
+        <div class="card-parent">
+          <div class="base">
+            <div class="card first-c" style="width: 20rem">
+              <img src="imges/14.jpg" class="card-img-top imgtop" alt="..." />
+
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <h5 class="card-title">VIP Packages</h5>
+                  <a href="#" class="btn btn-warning">Learn More</a>
+                </div>
+                <p class="card-text">
+                  Luxury services and five-star accommodation with private
+                   transport for a comfortable and exclusive journey.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="base in-middle">
+            <div class="card first-c" style="width: 20rem">
+              <img src="imges/16.jpg" class="card-img-top imgtop" alt="..." />
+
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <h5 class="card-title">Group Trips</h5>
+                  <a href="#" class="btn btn-warning">Book for Your Group</a>
+                </div>
+                <p class="card-text">
+                  Special discounts for groups with full coordination for all
+                   members, offering a collective and spiritual experience.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="base">
+            <div class="card first-c" style="width: 20rem">
+              <img src="imges/17.jpg" class="card-img-top imgtop" alt="..." />
+
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <h5 class="card-title">Family Packages</h5>
+                  <a href="#" class="btn btn-warning">Details</a>
+                </div>
+                <p class="card-text">
+                  Tailored packages for families, 
+                  ensuring the comfort of children and the elderly with dedicated services.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!----------------------------------------------------------------------->
+
+      <div class="container">
+        <div class="card-parent">
+          <div class="base in-first">
+            <div class="card first-c" style="width: 20rem">
+              <img src="imges/18.jpg" class="card-img-top imgtop" alt="..." />
+
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <h5 class="card-title">Transport Services</h5>
+                  <a href="#" class="btn btn-warning">Know More</a>
+                </div>
+                <p class="card-text">
+                  We provide modern and comfortable transport
+                   to move easily and safely between the holy sites and hotels.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="base in-middle">
+            <div class="card first-c" style="width: 20rem">
+              <img src="imges/19.jpg" class="card-img-top imgtop" alt="..." />
+
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-4 te">
+                  <h5 class="card-title">Extra Services</h5>
+                  <a href="#" class="btn btn-warning">Discover</a>
+                </div>
+                <p class="card-text">
+                  Health insurance, meals, and guided tours included in
+                   our programs for a smooth and worry-free journey.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br /><br />
+
+      <!------------------------------------------------------------------------------>
+      <div class="second-parent">
+        <div class="photo2"></div>
+      </div>
+      <hr />
+      <!--------------------------------------------------------------------------------->
+      <div class="main-title">
+        <h1 class="first-t">Moments of Grace from Holy Places</h1>
+      </div>
+
+      <div class="container col-sm">
+        <div class="row justify-content-start align-items-center">
+          <div class="col-sm">
+            <div class="profile-card col-sm">
+              <div
+                class="bg"
+                style="background-image: url('imges/21.jpg')"
+                col-sm
+              ></div>
+
+              <div class="content col-sm">
+                <h1>🕋The Holy Kaaba</h1>
+                <div class="date col-sm">
+                  <i>©</i>
+                  <span>September 18, 2025</span>
+                </div>
+
+                <div class="profile-footer mt-auto col-sm">
+                  <div class="avatar-wrap col-sm">
+                    <i><img src="imges/22.jpg" alt="avatar" /></i>
+                  </div>
+                  <div class="person-info col-sm">
+                    <div class="name col-sm">A symbol of unity and serenity</div>
+                    <div class="role col-sm">ends with heartfelt prayers</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm">
+            <div class="profile-card">
+              <div
+                class="bg"
+                style="background-image: url('imges/31.jpg')"
+              ></div>
+
+              <div class="content">
+                <h1>Blessed Zamzam</h1>
+                <div class="date">
+                  <i>©</i>
+                  <span> September 18, 2025</span>
+                </div>
+
+                <div class="profile-footer mt-auto">
+                  <div class="avatar-wrap">
+                    <img src="imges/20.jpg" alt="avatar" />
+                  </div>
+                  <div class="person-info">
+                    <div class="name">Pure water that never runs dry</div>
+                    <div class="role">Its drink is healing</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm">
+            <div class="profile-card">
+              <div
+                class="bg"
+                style="background-image: url('imges/34.jpg')"
+              ></div>
+
+              <div class="content">
+                <h1>Mount Arafat</h1>
+                <div class="date">
+                  <i>©</i>
+                  <span>September 18, 2025</span>
+                </div>
+
+                <div class="profile-footer mt-auto">
+                  <div class="avatar-wrap">
+                    <img src="imges/33.jpg" alt="avatar" />
+                  </div>
+                  <div class="person-info">
+                    <div class="name">The station of prayer and repentance</div>
+                    <div class="role">The Day of Arafah is the day of freedom from the Fire</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <br />
+        <br />
+        <!-------------------------------------------------------------->
+        <hr />
+        <div class="new-title">
+          <h1 class="n-title">Steps of Faith</h1>
+        </div>
+
+        
+
+        <!-- البطاقة  -->
+        <div class="row podcast-card flex-row-reverse">
+          <div class="col-sm">
+            <img
+              src="imges/23.jpg"
+              class="podcast-img"
+              alt="Podcast Image"
+            />
+          </div>
+          <div class="col-sm podcast-body">
+            <h4 class="podcast-title">🕌Podcast Title</h4>
+            <p class="podcast-meta">
+              <i class="bi bi-calendar"></i> Mon, May 25th 2020
+              <p class="line-u"></p>
+            </p>
+            <p class="podcast-text">
+              Discover the spiritual depth of Hajj and Umrah. Learn how each step of the pilgrimage reflects devotion,
+              humility, and unity among Muslims worldwide.
+            </p>
+            <div class="podcast-footer">
+              <button class="btn btn-dark btn-sm btn-custom">🎙 Podcast</button>
+              <button class="btn btn-secondary btn-sm btn-custom">
+                ⏱ 15 mins
+              </button>
+              <button class="btn btn-warning btn-sm btn-custom">
+                ▶ Play Episode
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row podcast-card col-sm">
+          <div class="col-sm">
+            <img
+              src="imges/24.jpg"
+              class="podcast-img fir1 col-sm"
+              alt="Podcast Image"
+              
+            />
+          </div>
+          <div class="col-sm podcast-body">
+            <h4 class="podcast-title">🕋Preparing for Umrah</h4>
+            <p class="podcast-meta">
+              <i class="bi bi-calendar"></i>Thu, June 4th 2020
+              <p class="line-u"></p>
+            </p>
+            <p class="podcast-text col-sm">
+              From packing essentials to spiritual readiness—this episode guides you
+              through everything you need before embarking on your Umrah journey.
+            </p>
+            <div class="podcast-footer col-sm">
+              <button class="btn btn-dark btn-sm btn-custom">🎙 Podcast</button>
+              <button class="btn btn-secondary btn-sm btn-custom">
+                ⏱ 12 mins
+              </button>
+              <button class="btn btn-warning btn-sm btn-custom">
+                ▶ Play Episode
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-------------------------------------------->
+        <div class="row podcast-card d-flex flex-row-reverse col-sm">
+          <div class="col-sm">
+            <img
+              src="imges/26.jpg"
+              class="podcast-img"
+              alt="Podcast Image"
+            />
+          </div>
+          <div class="col-sm podcast-body">
+            <h4 class="podcast-title">🌟The Journey of a Lifetime</h4>
+            <p class="podcast-meta">
+              <i class="bi bi-calendar"></i>Sun, July 12th 2020
+              <p class="line-u"></p>
+            </p>
+            <p class="podcast-text">
+              Hear inspiring stories from pilgrims who experienced Hajj for the first time. 
+              Their reflections will move your heart and prepare your soul.
+            </p>
+            <div class="podcast-footer">
+              <button class="btn btn-dark btn-sm btn-custom">🎙 Podcast</button>
+              <button class="btn btn-secondary btn-sm btn-custom">
+                ⏱ 18 mins
+              </button>
+              <button class="btn btn-warning btn-sm btn-custom">
+                ▶ Play Episode
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row podcast-card">
+          <div class="col-sm">
+            <img
+              src="imges/32.jpg"
+              class="podcast-img fir1"
+              alt="Podcast Image"
+            />
+          </div>
+          <div class="col-sm podcast-body">
+            <h4 class="podcast-title">🕊️Health & Safety During Pilgrimage</h4>
+            <p class="podcast-meta">
+              <i class="bi bi-calendar"></i>Wed, August 19th 2020
+              <p class="line-u"></p>
+            </p>
+            <p class="podcast-text">
+              Stay safe and spiritually focused. This episode covers health tips, 
+              travel advice, and how to maintain your energy during the sacred rituals.
+            </p>
+            <div class="podcast-footer">
+              <button class="btn btn-dark btn-sm btn-custom">🎙 Podcast</button>
+              <button class="btn btn-secondary btn-sm btn-custom">
+                ⏱ 12 mins
+              </button>
+              <button class="btn btn-warning btn-sm btn-custom">
+                ▶ Play Episode
+              </button>
+            </div>
+          </div>
+        </div>
+<!--------------------------------------------------------------------------------------->
+       
+        <div class="new-title">
+          <h1 class="n-title">Join Us</h1>
+        </div>
+
+        <div class="row icon-parent justify-content-center align-items-center col-sm">
+          <div class="twitter-box col-sm">
+             <div class="top-text">Subscribe Now</div>
+               <img src="imges/twetter.webp" alt="Twitter Logo">
+             <div class="bottom-text">Go to link</div>
+           </div>
+
+           <div class="twitter-box icon-2 col-sm">
+             <div class="top-text">Talk with Me</div>
+               <img src="imges/Whatsapp.jpg" alt="Twitter Logo">
+             <div class="bottom-text">Go to link</div>
+           </div>
+
+           <div class="twitter-box icon-3 col-sm">
+             <div class="top-text">Like the Page</div>
+               <img src="imges/In.jpg" alt="Twitter Logo">
+             <div class="bottom-text">Go to link</div>
+           </div>
+
+
+           <div class="twitter-box icon-4 col-sm">
+             <div class="top-text">Watch Vedios</div>
+               <img src="imges/Instgram.webp" alt="Twitter Logo">
+             <div class="bottom-text">Go to link</div>
+           </div>
+
+        </div>
+        <br>
+        <!------------------------------------------------------------->
+
+      </div>
+
+      
+    <footer class="row">
+
+      <div class="col-sm footcontent">
+        <p class="footline"></p>
+        <div class="title-with-image">
+           <div class="circle-img">
+            <img src="imges/30.jpg" alt="Company Logo">
+      
+           </div>
+           <h2 class="footitle">🕋 Al-Hajj Company</h2>
+    
+        </div>
+        <p class="footline"></p>
+        <div class="finalfoot">
+           <ul>
+             <li>📞Tel: +966-123-456-789</li>
+             <li>📍Address: Makkah,</li>
+             <li>📠Fax: +966-123-456-789</li>
+           </ul>
+
+        </div>
+      </div> 
+
+
+      <div class="col-sm footcontent con2">
+        <p class="footline"></p>
+        <div class="title-with-image">
+           <div class="circle-img">
+            <img src="imges/29.jpg" alt="Company Logo">
+      
+           </div>
+           <h2 class="footitle">🔗Important Links</h2>
+    
+        </div>
+        <p class="footline"></p>
+        <div class="finalfoot f9">
+           <ul>
+             <li>Book Your Pilgrimage</li>
+             <li>Contact Us on WhatsApp</li>
+             <li>Health & Safety Tips for Pilgrims</li>
+           </ul>
+
+        </div>
+      </div>
+
+
+      <div class="col-sm footcontent con3">
+        <p class="footline"></p>
+        <div class="title-with-image">
+           <div class="circle-img">
+            <img src="imges/27.jpg" alt="Company Logo">
+      
+           </div>
+           <h2 class="footitle">🌟Our Vision</h2>
+    
+        </div>
+        <p class="footline"></p>
+        <div class="finalfoot">
+           <ul>
+             <li>Serving All Pilgrims with Care</li>
+             <li>Excellence in Every Journey</li>
+             <li>Your Spiritual Journey Begins Here</li>
+           </ul>
+
+        </div>
+      </div>
+
+     <hr>
+
+      
+      
+      <div class="footer-bottom">
+      COPYRIGHT © 2025 AL-HAJJ COMPANY FOR UMRAH AND HAJJ – ALL RIGHTS RESERVED
+      </div>
+      <hr>
+    
+    </footer>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
